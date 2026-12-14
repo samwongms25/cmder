@@ -18,6 +18,7 @@
     "test": "npm run tests"
   },
   "dependencies": {
-    "jquery": "^4.1.0"
+    "jquery": "^4.1.0",
+    "python3": "^0.0.1"
   }
 }

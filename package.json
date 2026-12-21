@@ -1,7 +1,7 @@
 {
   "name": "sam_pack",
   "version": "1.0.0",
-  "description": "created on 7 Dec 2026 and stored under /media/sam/CRUZER/github/javascript",
+  "description": "modified on 21 Dec 2026 and stored under /media/sam/CRUZER/github/javascript",
   "homepage": "https://github.com/samwongms25/javascript#readme",
   "bugs": {
     "url": "https://github.com/samwongms25/javascript/issues"
@@ -15,10 +15,17 @@
   "type": "commonjs",
   "main": "App.js",
   "scripts": {
-    "test": "npm run tests"
+    "tests": "npm run tests",
+     "start": "http-server",
+    "dev": "webpack --mode development"
   },
   "dependencies": {
     "jquery": "^4.1.0",
     "python3": "^0.0.1"
+  },
+  "devDependencies": {
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
   }
-}
+ }
+

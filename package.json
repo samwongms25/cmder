@@ -16,7 +16,7 @@
   "main": "App.js",
   "scripts": {
     "tests": "npm run tests",
-     "start": "http-server",
+    "start": "http-server",
     "dev": "webpack --mode development"
   },
   "dependencies": {
@@ -27,5 +27,4 @@
     "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3"
   }
- }
-
+}

@@ -1,0 +1,39 @@
+{
+  "name": "cmder",
+  "version": "1.0.0",
+  "description": "\"npm init\" was carried out on 21 December by windows 10 \"Cmder\"",
+  "keywords": [
+    "private",
+    "cmder",
+    "project"
+  ],
+  "homepage": "https://github.com/samwongms25/cmder#readme",
+  "bugs": {
+    "url": "https://github.com/samwongms25/cmder/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samwongms25/cmder.git"
+  },
+  "license": "ISC",
+  "author": "Path: E:\\download\\cmder",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "http-server",
+    "test": "npm run tests",
+    "dev": "webpack --mode development"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1",
+    "jquery": "^4.1.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.114.2",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}

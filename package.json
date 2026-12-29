@@ -1,5 +1,5 @@
 {
-  "name": "cmder",
+  "name": "nodeproject",
   "version": "1.0.0",
   "description": "\"npm init\" was carried out on 21 December by windows 10 \"Cmder\"",
   "keywords": [
@@ -23,8 +23,8 @@
     "doc": "docs"
   },
   "scripts": {
-    "start": "http-server",
-    "test": "npm run tests",
+    "start": "webpack-dev-server --mode development --open",
+    "test": "npm run test",
     "dev": "webpack --mode development"
   },
   "dependencies": {
@@ -32,6 +32,16 @@
     "jquery": "^4.1.0"
   },
   "devDependencies": {
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "html-loader": "^3.1.2",
+    "html-webpack-plugin": "^5.3.1",
+    "mini-css-extract-plugin": "^2.10.2",
+    "sass": "^2.3.0",
+    "sass-loader": "^17.2.0",
+    "style-loader": "^4.0.0",
     "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1"

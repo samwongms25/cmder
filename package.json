@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "nodeproject",
   "version": "1.0.0",
   "description": "\"npm init\" was carried out on 21 December by windows 10 \"Cmder\"",
@@ -6,6 +7,13 @@
     "private",
     "cmder",
     "project"
+=======
+  "name": "nodepro",
+  "version": "1.0.0",
+  "description": "backend",
+  "keywords": [
+    "master"
+>>>>>>> 6e192d1 (at the directory E: \download\cmder\nodepro\)
   ],
   "homepage": "https://github.com/samwongms25/cmder#readme",
   "bugs": {
@@ -16,6 +24,7 @@
     "url": "git+https://github.com/samwongms25/cmder.git"
   },
   "license": "ISC",
+<<<<<<< HEAD
   "author": "Path: E:\\download\\cmder",
   "type": "commonjs",
   "main": "index.js",
@@ -45,5 +54,15 @@
     "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1"
+=======
+  "author": "Sam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run tests"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+>>>>>>> 6e192d1 (at the directory E: \download\cmder\nodepro\)
   }
 }

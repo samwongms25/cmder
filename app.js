@@ -13,5 +13,6 @@ app.get('/', (req, res) => {
 app.listen(port, () => {
 	console.log(`Sam Wong, Do as I tell you. Open your browser and input localhost: ${port}`);
 	console.log("This 'app.js' is saved in the directory E: download\\cmder\\nodepro\\");
+	console.log("about to upload to github")
 });
 	

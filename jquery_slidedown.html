@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script> 
+$(document).ready(function(){
+  $("#flip").click(function(){
+    $("#panel").slideDown("slow");
+    const b = document.getElementById("filename");
+    b.textContent = "Updated message 'E: download \\cmder \\jquery_slidedown.html'";
+  });
+});
+
+</script>
+<style> 
+#filename {
+  font-size: 40px;
+    color: rgb(77, 16, 190);
+  padding: 35px;
+  text-align: center;
+  background-color: #8bb3c5;
+  border: solid 10px #ee1010;
+}
+
+#panel, #flip {
+    font-size: 40px;
+    color: red;
+  padding: 15px;
+  text-align: center;
+  background-color: #15eecc;
+  border: solid 10px #c3c3c3;
+}
+
+#panel {
+  padding: 150px;
+  display: none;
+}
+</style>
+</head>
+<body>
+<h1 id="filename">Right click inside the editor and select 'Open with live server'</h1>
+<div id="flip">Click me</div>
+<div id="panel">By clicking the button, the first line of text has been replaced</div>
+
+</body>
+</html>
